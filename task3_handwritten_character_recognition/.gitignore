@@ -1,0 +1,4 @@
+data/
+checkpoints/
+checkpoints_emnist/
+__pycache__/
